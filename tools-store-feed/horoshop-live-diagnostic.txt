@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 46214130
+Bytes: 46212965
 Root: yml_catalog
 Candidates: 5522
 Rows written: 5522
@@ -17,7 +17,7 @@ vendorCode: 5522
 vendor: 5522
 name: 5522
 description: 5522
-oldprice: 5012
+oldprice: 4973
 param: 3585
 category: 383
 yml_catalog: 1
@@ -31,7 +31,7 @@ First candidate preview:
 <offer id="512" group_id="30792" available="true">
     <url>https://tools-store.com.ua/einhell-tc-sm-2131-1-dual/</url>
     <oldprice>10950</oldprice>
-    <price>8497</price>
+    <price>8760</price>
     <currencyId>UAH</currencyId>
     <categoryId>1494</categoryId>
     <picture>https://tools-store.com.ua/content/images/13/34705319293712_+9699129331.jpeg</picture>
