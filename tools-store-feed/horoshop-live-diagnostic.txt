@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 48278795
+Bytes: 48370556
 Root: yml_catalog
 Candidates: 5621
 Rows written: 5621
@@ -17,8 +17,8 @@ vendorCode: 5621
 vendor: 5621
 name: 5621
 description: 5621
-oldprice: 5051
-param: 3603
+oldprice: 5056
+param: 3654
 category: 383
 yml_catalog: 1
 shop: 1
