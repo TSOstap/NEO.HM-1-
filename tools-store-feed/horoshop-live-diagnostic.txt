@@ -1,24 +1,24 @@
 HTTP: 200
-Bytes: 48365409
+Bytes: 49203067
 Root: yml_catalog
-Candidates: 5621
-Rows written: 5621
+Candidates: 5660
+Rows written: 5660
 Missing vendor code: 0
 Missing status: 0
 Missing offer id: 0
 Top tags:
-picture: 34772
-offer: 5621
-url: 5621
-price: 5621
-currencyId: 5621
-categoryId: 5621
-vendorCode: 5621
-vendor: 5621
-name: 5621
-description: 5621
-oldprice: 5198
-param: 3654
+picture: 34970
+offer: 5660
+url: 5660
+price: 5660
+currencyId: 5660
+categoryId: 5660
+vendorCode: 5660
+vendor: 5660
+name: 5660
+description: 5660
+oldprice: 5238
+param: 3658
 category: 383
 yml_catalog: 1
 shop: 1
