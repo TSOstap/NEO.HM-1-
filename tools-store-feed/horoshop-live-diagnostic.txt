@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 49244960
+Bytes: 49244869
 Root: yml_catalog
 Candidates: 5660
 Rows written: 5660
@@ -17,7 +17,7 @@ vendorCode: 5660
 vendor: 5660
 name: 5660
 description: 5660
-oldprice: 5241
+oldprice: 5243
 param: 3679
 category: 383
 yml_catalog: 1
