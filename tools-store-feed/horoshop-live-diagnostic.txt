@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 49244869
+Bytes: 49294544
 Root: yml_catalog
 Candidates: 5660
 Rows written: 5660
@@ -19,7 +19,7 @@ name: 5660
 description: 5660
 oldprice: 5243
 param: 3679
-category: 383
+category: 394
 yml_catalog: 1
 shop: 1
 currencies: 1
