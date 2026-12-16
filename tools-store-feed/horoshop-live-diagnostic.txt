@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 49310214
+Bytes: 49318518
 Root: yml_catalog
 Candidates: 5660
 Rows written: 5660
