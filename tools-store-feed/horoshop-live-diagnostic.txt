@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 49318518
+Bytes: 49403856
 Root: yml_catalog
 Candidates: 5660
 Rows written: 5660
@@ -7,7 +7,7 @@ Missing vendor code: 0
 Missing status: 0
 Missing offer id: 0
 Top tags:
-picture: 34969
+picture: 34977
 offer: 5660
 url: 5660
 price: 5660
@@ -17,7 +17,7 @@ vendorCode: 5660
 vendor: 5660
 name: 5660
 description: 5660
-oldprice: 5243
+oldprice: 5245
 param: 3680
 category: 394
 yml_catalog: 1
