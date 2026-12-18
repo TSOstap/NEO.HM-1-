@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 49195946
+Bytes: 49195891
 Root: yml_catalog
 Candidates: 5616
 Rows written: 5616
@@ -17,7 +17,7 @@ vendorCode: 5616
 vendor: 5616
 name: 5616
 description: 5616
-oldprice: 5201
+oldprice: 5199
 param: 3624
 category: 394
 yml_catalog: 1
