@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 52090997
+Bytes: 52105913
 Root: yml_catalog
 Candidates: 6204
 Rows written: 6204
@@ -7,7 +7,7 @@ Missing vendor code: 0
 Missing status: 0
 Missing offer id: 0
 Top tags:
-picture: 37326
+picture: 37333
 offer: 6204
 url: 6204
 price: 6204
