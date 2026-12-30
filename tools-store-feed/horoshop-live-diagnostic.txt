@@ -1,5 +1,5 @@
 HTTP: 200
-Bytes: 52085401
+Bytes: 52088200
 Root: yml_catalog
 Candidates: 6204
 Rows written: 6204
@@ -17,7 +17,7 @@ vendorCode: 6204
 vendor: 6204
 name: 6204
 description: 6204
-oldprice: 5797
+oldprice: 5798
 param: 3624
 category: 396
 yml_catalog: 1
