@@ -1,23 +1,23 @@
 HTTP: 200
-Bytes: 56277204
+Bytes: 57280286
 Root: yml_catalog
-Candidates: 6795
-Rows written: 6795
+Candidates: 6796
+Rows written: 6796
 Missing vendor code: 0
 Missing status: 0
 Missing offer id: 0
 Top tags:
-picture: 40574
-offer: 6795
-url: 6795
-price: 6795
-currencyId: 6795
-categoryId: 6795
-vendorCode: 6795
-vendor: 6795
-name: 6795
-description: 6795
-oldprice: 6388
+picture: 40582
+offer: 6796
+url: 6796
+price: 6796
+currencyId: 6796
+categoryId: 6796
+vendorCode: 6796
+vendor: 6796
+name: 6796
+description: 6796
+oldprice: 6386
 param: 3624
 category: 413
 yml_catalog: 1
@@ -31,7 +31,7 @@ First candidate preview:
 <offer id="512" group_id="30792" available="true">
     <url>https://tools-store.com.ua/einhell-tc-sm-2131-1-dual/</url>
     <oldprice>10950</oldprice>
-    <price>8585</price>
+    <price>8760</price>
     <currencyId>UAH</currencyId>
     <categoryId>1494</categoryId>
     <picture>https://tools-store.com.ua/content/images/13/34705319293712_+9699129331.jpeg</picture>
